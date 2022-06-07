@@ -1,5 +1,5 @@
 # 1주차
-# Docker Redis
+## Docker Redis
 
 1. **Redis 이미지 다운로드**
 
@@ -13,7 +13,7 @@ docker image pull redis
 > redis는 기본적으로 6379 포트를 사용합니다. Dockerfile에서 EXPOSE 6379
 > 
 
-# **Docker network 구성**
+## **Docker network 구성**
 
 > 지금 상태로 run해도 되지만, redis-cli도 같이 구동하여 통신해야하므로 
 2개의 컨테이너를 실행하여야하며,
@@ -23,7 +23,7 @@ docker image pull redis
 1. 네트워크 생성 및 확인
 
 ```bash
-# redis-net 이라는 이름으로 네트워크 생성
+## redis-net 이라는 이름으로 네트워크 생성
 
 docker network create redis-net
 
@@ -54,7 +54,7 @@ docker run -it --network redis-net --rm redis redis-cli -h redis-server
 ![image](https://user-images.githubusercontent.com/86584999/172357249-1d16fedd-4002-404f-b884-6d50b80f0d78.png)
 
 
-# Redis 사용
+## Redis 사용
 
 ```bash
 # 데이터 저장) set key value
